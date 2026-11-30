@@ -12,6 +12,7 @@ Do not add personal information to this public site. That includes student or fa
 
 - `index.html`: all recaps, newest first
 - `archive/`: Old editions
+- `2026-11-29/`: Ancient and Modern Necromancy, alias Mesmerism and Hypnotism, Denounced
 - `2026-11-15/`: Mortals and Immortals: Off with the Old, On with the New
 - `2026-11-08/`: Adam and Fallen Man
 
